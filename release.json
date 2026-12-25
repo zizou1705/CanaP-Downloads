@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "published": true,
+  "version": "1.6.2",
+  "publishedAt": "2026-12-25",
+  "android": {
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.2/CanaP-Android-1.6.2.apk.chiffre",
+    "file": "CanaP-Android-1.6.2.apk",
+    "bytes": 12744260,
+    "sha256": "2aff2ee629ec1fd3c9d0d3403997240815a2311697a7e360a6f811e01d6981b7",
+    "package": "fr.famille.iptv.tv",
+    "versionCode": 29,
+    "minSdk": 28,
+    "certSha256": "232f4158fa75f62d9fb407f8e4d244351e8d3f50f1c99619508c0a8efde4d77b",
+    "chiffre": "eb185106bdcb5b8d04112c7d34cf3038",
+    "morceaux": 1
+  },
+  "windows": {
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.2/CanaP-Installation-1.6.2-x64.exe.chiffre",
+    "file": "CanaP-Installation-1.6.2-x64.exe",
+    "bytes": 141043233,
+    "sha256": "4d6adddf37991aa31df4812b92e49cf1611d7dab6556a35060b3e075ef3d10df",
+    "arch": "x64",
+    "authenticode": false,
+    "chiffre": "1f4c2f477dbc6290d9aa147fa2df48bb",
+    "morceaux": 3
+  },
+  "signature": {
+    "alg": "ECDSA-P256-SHA256",
+    "keyId": "canap-maj-1",
+    "value": "MEYCIQDSRum1Ev7+L/0AZhReQYV0xfWfvgQnvn7LIHCIMX4kXgIhAOC//pFTwTREWdytBreK7+t3u+UdJgRAgfqeXdyMweuZ"
+  }
+}
