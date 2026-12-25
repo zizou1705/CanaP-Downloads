@@ -2,33 +2,33 @@
   "schema": 1,
   "channel": "stable",
   "published": true,
-  "version": "1.6.2",
+  "version": "1.6.3",
   "publishedAt": "2026-12-25",
   "android": {
-    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.2/CanaP-Android-1.6.2.apk.chiffre",
-    "file": "CanaP-Android-1.6.2.apk",
-    "bytes": 12744260,
-    "sha256": "2aff2ee629ec1fd3c9d0d3403997240815a2311697a7e360a6f811e01d6981b7",
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.3/CanaP-Android-1.6.3.apk.chiffre",
+    "file": "CanaP-Android-1.6.3.apk",
+    "bytes": 12760644,
+    "sha256": "7abea67d85d7a669a62e5011e5931c05d7ee258f9af054cc31ba7bfe35002606",
     "package": "fr.famille.iptv.tv",
-    "versionCode": 29,
+    "versionCode": 30,
     "minSdk": 28,
     "certSha256": "232f4158fa75f62d9fb407f8e4d244351e8d3f50f1c99619508c0a8efde4d77b",
-    "chiffre": "eb185106bdcb5b8d04112c7d34cf3038",
+    "chiffre": "74d8489dc19eed8c0911bdd6c4dbf826",
     "morceaux": 1
   },
   "windows": {
-    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.2/CanaP-Installation-1.6.2-x64.exe.chiffre",
-    "file": "CanaP-Installation-1.6.2-x64.exe",
-    "bytes": 141043233,
-    "sha256": "4d6adddf37991aa31df4812b92e49cf1611d7dab6556a35060b3e075ef3d10df",
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.3/CanaP-Installation-1.6.3-x64.exe.chiffre",
+    "file": "CanaP-Installation-1.6.3-x64.exe",
+    "bytes": 141035717,
+    "sha256": "83d67392a37dde4d6e425b0c375631be993ca7c3ded3874f08b18983b9ef01ff",
     "arch": "x64",
     "authenticode": false,
-    "chiffre": "1f4c2f477dbc6290d9aa147fa2df48bb",
+    "chiffre": "82c0ff2ff06293da7d0c85ce225f988c",
     "morceaux": 3
   },
   "signature": {
     "alg": "ECDSA-P256-SHA256",
     "keyId": "canap-maj-1",
-    "value": "MEYCIQDSRum1Ev7+L/0AZhReQYV0xfWfvgQnvn7LIHCIMX4kXgIhAOC//pFTwTREWdytBreK7+t3u+UdJgRAgfqeXdyMweuZ"
+    "value": "MEUCIQCA6gJXwe45cYbJqVkZbon98BebiersoVsO3HzdEozsCQIgLAwB4FbWbMBuI+YKVEYg4JjqoiHlO7mf3BtGAjsJ5nk="
   }
 }
