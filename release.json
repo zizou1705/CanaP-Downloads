@@ -2,33 +2,33 @@
   "schema": 1,
   "channel": "stable",
   "published": true,
-  "version": "1.6.3",
-  "publishedAt": "2026-12-25",
+  "version": "1.6.4",
+  "publishedAt": "2026-12-26",
   "android": {
-    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.3/CanaP-Android-1.6.3.apk.chiffre",
-    "file": "CanaP-Android-1.6.3.apk",
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.4/CanaP-Android-1.6.4.apk.chiffre",
+    "file": "CanaP-Android-1.6.4.apk",
     "bytes": 12760644,
-    "sha256": "7abea67d85d7a669a62e5011e5931c05d7ee258f9af054cc31ba7bfe35002606",
+    "sha256": "07e95f516ba2bb9f7d11c5e55f9f1231dde4d533c34c079b947bb6724586dcb3",
     "package": "fr.famille.iptv.tv",
-    "versionCode": 30,
+    "versionCode": 31,
     "minSdk": 28,
     "certSha256": "232f4158fa75f62d9fb407f8e4d244351e8d3f50f1c99619508c0a8efde4d77b",
-    "chiffre": "74d8489dc19eed8c0911bdd6c4dbf826",
+    "chiffre": "f58b6ac85a1e033d1502616ef376f2b2",
     "morceaux": 1
   },
   "windows": {
-    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.3/CanaP-Installation-1.6.3-x64.exe.chiffre",
-    "file": "CanaP-Installation-1.6.3-x64.exe",
-    "bytes": 141035717,
-    "sha256": "83d67392a37dde4d6e425b0c375631be993ca7c3ded3874f08b18983b9ef01ff",
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.4/CanaP-Installation-1.6.4-x64.exe.chiffre",
+    "file": "CanaP-Installation-1.6.4-x64.exe",
+    "bytes": 141016251,
+    "sha256": "bec8a33c435781c05d6dbc61663a55e50425ec60eaae7d14a897e1d9ae847298",
     "arch": "x64",
     "authenticode": false,
-    "chiffre": "82c0ff2ff06293da7d0c85ce225f988c",
+    "chiffre": "4c09b805ab7ef4b9a17647e15a96befe",
     "morceaux": 3
   },
   "signature": {
     "alg": "ECDSA-P256-SHA256",
     "keyId": "canap-maj-1",
-    "value": "MEUCIQCA6gJXwe45cYbJqVkZbon98BebiersoVsO3HzdEozsCQIgLAwB4FbWbMBuI+YKVEYg4JjqoiHlO7mf3BtGAjsJ5nk="
+    "value": "MEUCIDSHgf2Ei6Bg1jGrovGhnO5r2mKUPK+UNjfyjORXB7GFAiEAknmCc0lXfJ71X+AoXWQgu69BTDxE7ZJHUW6SO9etcXc="
   }
 }
