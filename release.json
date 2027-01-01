@@ -2,33 +2,33 @@
   "schema": 1,
   "channel": "stable",
   "published": true,
-  "version": "1.6.6",
-  "publishedAt": "2026-12-28",
+  "version": "1.6.7",
+  "publishedAt": "2027-01-01",
   "android": {
-    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.6/CanaP-Android-1.6.6.apk.chiffre",
-    "file": "CanaP-Android-1.6.6.apk",
-    "bytes": 12809796,
-    "sha256": "c8b269a8425c99b80b7f9aca16b4aef904bb4d5bfecca606cf2bb093f828a690",
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.7/CanaP-Android-1.6.7.apk.chiffre",
+    "file": "CanaP-Android-1.6.7.apk",
+    "bytes": 12826180,
+    "sha256": "4cf25c9ced24aaf9f14a47a4c839a34941f0ad3426d36e23b41af7fc20fd6940",
     "package": "fr.famille.iptv.tv",
-    "versionCode": 33,
+    "versionCode": 34,
     "minSdk": 28,
     "certSha256": "232f4158fa75f62d9fb407f8e4d244351e8d3f50f1c99619508c0a8efde4d77b",
-    "chiffre": "4e71389d92b98a85bc57c7b5f02f6898",
+    "chiffre": "f94603301771eff30a7c6c7d000a3ff3",
     "morceaux": 1
   },
   "windows": {
-    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.6/CanaP-Installation-1.6.6-x64.exe.chiffre",
-    "file": "CanaP-Installation-1.6.6-x64.exe",
-    "bytes": 121731188,
-    "sha256": "0facf9951451d62cf720c7e5bd2bf58ddcd4b1c87d3def78149b8192f42e6a1e",
+    "url": "https://zizou1705.github.io/CanaP-Downloads/fichiers/v1.6.7/CanaP-Installation-1.6.7-x64.exe.chiffre",
+    "file": "CanaP-Installation-1.6.7-x64.exe",
+    "bytes": 121798609,
+    "sha256": "e2deaa109c1d090f61547aaea7c1d1a51deb7beb9cf7ffdc15550302d4346c85",
     "arch": "x64",
     "authenticode": false,
-    "chiffre": "c192f33565fd31a5e685f004ae3964bf",
+    "chiffre": "c8543ce129d7cf162060475a426e42d5",
     "morceaux": 3
   },
   "signature": {
     "alg": "ECDSA-P256-SHA256",
     "keyId": "canap-maj-1",
-    "value": "MEUCIGj1kMLFt6CFtHEN1nvYqVe0dtpIacRofdhE9IYY8UmpAiEAxdtZkF9RbVD1Y4sNy/RRzFdzeLEwcuLMWkOFlfNhO/A="
+    "value": "MEYCIQCQ289O/W8nSc2fgJyv+Cs5Xyb1UCy1mAVQrjbKgdW8aAIhAKsGq5rzLDW5WLRENqguFdOBw3ejVQJimWF32W6Qc+NS"
   }
 }
